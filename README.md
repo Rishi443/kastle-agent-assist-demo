@@ -1,3 +1,40 @@
+Agent Assist Demo
+
+Standalone Next.js app for call summarization and agent assist.
+
+Quickstart
+
+```bash
+npm install
+npm run dev
+# open http://localhost:3000 and click "Open Demo"
+```
+
+Env (optional)
+Create `.env.local` to enable real providers:
+
+```
+OPENAI_API_KEY=...
+ANTHROPIC_API_KEY=...
+SUMMARY_MODEL=gpt-4o-mini
+BASIC_AUTH_PASSWORD=demo123 # optional basic auth gate
+```
+
+Features
+- Loan info cards from fixtures
+- Simulated transcription with orb animation and Start/Stop toggle
+- LLM-based summarization (OpenAI/Anthropic) with template fallback
+- Editable summary and submit flow
+- Call History with search
+- Analytics summary tiles
+- Local persistence via Zustand + storage
+
+Provider toggles
+- Transcription: Simulated (default), Deepgram, OpenAI Whisper (UI only; wire-up later)
+- Summarizer: OpenAI or Anthropic based on available keys
+
+Notes
+- This app is demo-focused and keeps state locally. Swap to APIs/DB as needed.
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
 ## Getting Started

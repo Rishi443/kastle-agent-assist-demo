@@ -1,0 +1,13 @@
+{
+    "Changes": [{
+        "Action": "CREATE",
+        "ResourceRecordSet": {
+            "Name": "copilot.prod1.kastle.ai",
+            "Type": "CNAME",
+            "TTL": 300,
+            "ResourceRecords": [{
+                "Value": "k8s-default-agentass-957c04344a-730714789.us-west-2.elb.amazonaws.com"
+            }]
+        }
+    }]
+}
